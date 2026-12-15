@@ -48,6 +48,8 @@
 
 ## 📂 Notable Projects
 
+- [Hashcheck-rs](https://github.com/sms1sis/Hashcheck-rs):
+  A Rust rewrite Android app: generate hashes of text, files and folders, and compare them with the hash you were given.
 - [OxidOH](https://github.com/sms1sis/OxidOH):   
   A Rust implementation of an Oblivious DNS over HTTPS (ODoH) proxy for Android.
 - [https_dns_proxy_rust](https://github.com/sms1sis/https_dns_proxy_rust):   
