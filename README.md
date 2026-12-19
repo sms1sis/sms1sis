@@ -48,18 +48,18 @@
 
 ## 📂 Notable Projects
 
-- [dexter](https://github.com/sms1sis/dexter):   
-  A CLI tool to analyze Android app optimization profiles.
-- [OxidOH](https://github.com/sms1sis/OxidOH):   
-  A Rust implementation of an Oblivious DNS over HTTPS (ODoH) proxy for Android.
-- [https_dns_proxy_rust](https://github.com/sms1sis/https_dns_proxy_rust):   
-  A lightweight, asynchronous DNS-to-HTTPS (DoH) proxy written in Rust.
-- [Compares_two_folders](https://github.com/sms1sis/Compares_two_folders):   
-  A utility to compare the contents of two folders, written in RUST.
 - [WiFi-Config-Tuner](https://github.com/sms1sis/WiFi-Config-Tuner):   
   This Root module lets you switch your device's Wi-Fi driver configuration.
+- [OxidOH](https://github.com/sms1sis/OxidOH):   
+  A Rust implementation of an Oblivious DNS over HTTPS (ODoH) proxy for Android.
+- [SafeDNS](https://github.com/sms1sis/SafeDNS):   
+  SafeDNS is a lightweight, asynchronous DNS-over-HTTPS (DoH) proxy written in Rust, packaged as a modern Android app.
 - [Hashcheck-rs](https://github.com/sms1sis/Hashcheck-rs):
   A Rust rewrite Android app: generate hashes of text, files and folders, and compare them with the hash you were given.
+- [Compares_two_folders](https://github.com/sms1sis/Compares_two_folders):   
+  A utility to compare the contents of two folders, written in RUST.
+- [dexter](https://github.com/sms1sis/dexter):   
+  A CLI tool to analyze Android app optimization profiles.
 - [termux-setup](https://github.com/sms1sis/termux-setup):   
   A comprehensive script to automate the setup of a complete development environment on Termux & debian based proot-distro.
 
